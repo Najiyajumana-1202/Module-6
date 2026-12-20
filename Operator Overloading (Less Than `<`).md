@@ -45,9 +45,8 @@ print(ob1 < ob2)
 
 ```
 ## Output
-```
-ob1 is less than ob2
-```
+<img width="1203" height="442" alt="image" src="https://github.com/user-attachments/assets/da4cd97a-1017-440e-bd94-c7a9f8142c9c" />
+
 ## Result
 Thus, the Python program to demonstrate operator overloading by overloading the less than (<) operator using a custom class was executed successfully.
 
