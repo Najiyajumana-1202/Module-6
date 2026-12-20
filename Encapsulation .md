@@ -43,11 +43,8 @@ r.display()
 
 ```
 ## Output
-```
-Length: 10
-Breadth: 5
+<img width="1432" height="457" alt="image" src="https://github.com/user-attachments/assets/7feb2e70-8acd-48a2-97f8-48f4c6a871f8" />
 
-```
 ## Result
 Thus, Encapsulation in Python was implemented successfully using private member variables __length and __breadth in the Rectangle class.
 
